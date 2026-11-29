@@ -1336,11 +1336,11 @@
                 "id": 651622038,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T02:21:17Z",
-                "open_issues": 211,
+                "last_commit": "2026-11-28T23:22:03Z",
+                "open_issues": 210,
                 "owner": "allenai",
                 "repo": "open-instruct",
-                "stars": 3951,
+                "stars": 3953,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:51:39.097Z"
@@ -1427,7 +1427,7 @@
                 "open_issues": 167,
                 "owner": "nlpxucan",
                 "repo": "WizardLM",
-                "stars": 9473,
+                "stars": 9472,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:51:39.097Z"
@@ -1448,7 +1448,7 @@
                 "open_issues": 86,
                 "owner": "AlibabaResearch",
                 "repo": "DAMO-ConvAI",
-                "stars": 1628,
+                "stars": 1627,
                 "topics": [
                   "conversational-ai",
                   "deep-learning",
@@ -2022,7 +2022,7 @@
                 "open_issues": 26,
                 "owner": "Hello-SimpleAI",
                 "repo": "chatgpt-comparison-detection",
-                "stars": 1515,
+                "stars": 1516,
                 "topics": [
                   "ai",
                   "chatbot",
@@ -2196,7 +2196,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:37:21.922Z",
+    "last_updated": "2026-11-29T02:42:57.155Z",
     "original_repository_info": {
       "archived": false,
       "description": "Papers and Datasets on Instruction Tuning and Following. ✨✨✨",
